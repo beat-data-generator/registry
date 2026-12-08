@@ -43,6 +43,11 @@
       "url": "https://github.com/beat-data-generator/bdg_plugin_adofai/releases/download/v0.4.1/plugin.zip",
       "sha256": "1f82a1ef0080cf8afe2208e59e85c90a77a1914ff65f81687362e21bccedde98",
       "size": 46848
+    },
+    "0.4.3": {
+      "url": "https://github.com/beat-data-generator/bdg_plugin_adofai/releases/download/v0.4.3/plugin.zip",
+      "sha256": "4b66d36520859102fba5541cd49c16fdca1d530a80eb733374e2ef6d628bd319",
+      "size": 67349
     }
   }
 }
